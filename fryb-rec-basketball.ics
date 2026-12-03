@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendar-feeds//calendar_filter.py//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rec Basketball
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20261205T153000Z@calendar-feeds
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T153000Z
+DTEND:20261205T163000Z
+SUMMARY:Rec basketball: away vs Team 01 (Gym B)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 04 @ Team Name 01
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20261212T153000Z@calendar-feeds
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T153000Z
+DTEND:20261212T163000Z
+SUMMARY:Rec basketball: home vs Team 06 (Gym B)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Team Name 04
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20261219T153000Z@calendar-feeds
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T153000Z
+DTEND:20261219T163000Z
+SUMMARY:Rec basketball: away vs Team 02 (Gym A)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Team Name 04 @ Team Name 02
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270109T153000Z@calendar-feeds
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T153000Z
+DTEND:20270109T163000Z
+SUMMARY:Rec basketball: home vs Team 05 (Gym A)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Team Name 05 @ Team Name 04
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270116T153000Z@calendar-feeds
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T153000Z
+DTEND:20270116T163000Z
+SUMMARY:Rec basketball: away vs Team 03 (Gym B)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 04 @ Team Name 03
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270123T153000Z@calendar-feeds
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T153000Z
+DTEND:20270123T163000Z
+SUMMARY:Rec basketball: home vs Team 01 (Gym C)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Team Name 01 @ Team Name 04
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270130T153000Z@calendar-feeds
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T153000Z
+DTEND:20270130T163000Z
+SUMMARY:Rec basketball: home vs Team 06 (Gym B)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Team Name 04
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270206T153000Z@calendar-feeds
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T153000Z
+DTEND:20270206T163000Z
+SUMMARY:Rec basketball: away vs Team 02 (Gym A)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Team Name 04 @ Team Name 02
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270213T153000Z@calendar-feeds
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T153000Z
+DTEND:20270213T163000Z
+SUMMARY:Rec basketball: home vs Team 05 (Gym A)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Team Name 05 @ Team Name 04
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270220T153000Z@calendar-feeds
+DTSTAMP:20270220T000000Z
+DTSTART:20270220T153000Z
+DTEND:20270220T163000Z
+SUMMARY:Rec basketball: away vs Team 03 (Gym B)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 04 @ Team Name 03
+END:VEVENT
+BEGIN:VEVENT
+UID:fryb-rec-basketball-20270227T153000Z@calendar-feeds
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T153000Z
+DTEND:20270227T163000Z
+SUMMARY:Rec basketball: away vs Team 01 (Gym C)
+LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
+DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Team Name 04 @ Team Name 01
+END:VEVENT
+END:VCALENDAR
