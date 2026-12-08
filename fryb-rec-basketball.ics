@@ -9,7 +9,7 @@ UID:fryb-rec-basketball-20261205T153000Z@calendar-feeds
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T153000Z
 DTEND:20261205T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Helfrich 01 (Gym B)
+SUMMARY:Rec @ Helfrich 01 (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Helfrich 01
 END:VEVENT
@@ -18,7 +18,7 @@ UID:fryb-rec-basketball-20261212T153000Z@calendar-feeds
 DTSTAMP:20261212T000000Z
 DTSTART:20261212T153000Z
 DTEND:20261212T163000Z
-SUMMARY:Rec basketball: Team Name 06 @ Maszczak 04 (Gym B)
+SUMMARY:Rec vs Team 06 (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04
 END:VEVENT
@@ -27,7 +27,7 @@ UID:fryb-rec-basketball-20261219T153000Z@calendar-feeds
 DTSTAMP:20261219T000000Z
 DTSTART:20261219T153000Z
 DTEND:20261219T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Henry 02 (Gym A)
+SUMMARY:Rec @ Henry 02 (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02
 END:VEVENT
@@ -36,7 +36,7 @@ UID:fryb-rec-basketball-20270109T153000Z@calendar-feeds
 DTSTAMP:20270109T000000Z
 DTSTART:20270109T153000Z
 DTEND:20270109T163000Z
-SUMMARY:Rec basketball: Hurley 05 @ Maszczak 04 (Gym A)
+SUMMARY:Rec vs Hurley 05 (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04
 END:VEVENT
@@ -45,7 +45,7 @@ UID:fryb-rec-basketball-20270116T153000Z@calendar-feeds
 DTSTAMP:20270116T000000Z
 DTSTART:20270116T153000Z
 DTEND:20270116T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Stansfield 03 (Gym B)
+SUMMARY:Rec @ Stansfield 03 (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03
 END:VEVENT
@@ -54,7 +54,7 @@ UID:fryb-rec-basketball-20270123T153000Z@calendar-feeds
 DTSTAMP:20270123T000000Z
 DTSTART:20270123T153000Z
 DTEND:20270123T163000Z
-SUMMARY:Rec basketball: Helfrich 01 @ Maszczak 04 (Gym C)
+SUMMARY:Rec vs Helfrich 01 (Gym C)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Helfrich 01 @ Maszczak 04
 END:VEVENT
@@ -63,7 +63,7 @@ UID:fryb-rec-basketball-20270130T153000Z@calendar-feeds
 DTSTAMP:20270130T000000Z
 DTSTART:20270130T153000Z
 DTEND:20270130T163000Z
-SUMMARY:Rec basketball: Team Name 06 @ Maszczak 04 (Gym B)
+SUMMARY:Rec vs Team 06 (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04
 END:VEVENT
@@ -72,7 +72,7 @@ UID:fryb-rec-basketball-20270206T153000Z@calendar-feeds
 DTSTAMP:20270206T000000Z
 DTSTART:20270206T153000Z
 DTEND:20270206T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Henry 02 (Gym A)
+SUMMARY:Rec @ Henry 02 (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02
 END:VEVENT
@@ -81,7 +81,7 @@ UID:fryb-rec-basketball-20270213T153000Z@calendar-feeds
 DTSTAMP:20270213T000000Z
 DTSTART:20270213T153000Z
 DTEND:20270213T163000Z
-SUMMARY:Rec basketball: Hurley 05 @ Maszczak 04 (Gym A)
+SUMMARY:Rec vs Hurley 05 (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04
 END:VEVENT
@@ -90,7 +90,7 @@ UID:fryb-rec-basketball-20270220T153000Z@calendar-feeds
 DTSTAMP:20270220T000000Z
 DTSTART:20270220T153000Z
 DTEND:20270220T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Stansfield 03 (Gym B)
+SUMMARY:Rec @ Stansfield 03 (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03
 END:VEVENT
@@ -99,7 +99,7 @@ UID:fryb-rec-basketball-20270227T153000Z@calendar-feeds
 DTSTAMP:20270227T000000Z
 DTSTART:20270227T153000Z
 DTEND:20270227T163000Z
-SUMMARY:Rec basketball: Maszczak 04 @ Helfrich 01 (Gym C)
+SUMMARY:Rec @ Helfrich 01 (Gym C)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
 DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Maszczak 04 @ Helfrich 01
 END:VEVENT
