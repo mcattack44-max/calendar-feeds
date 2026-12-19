@@ -17,14 +17,14 @@ DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Helfric
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20261212T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20261212T153000Z
 DTEND:20261212T163000Z
-SUMMARY:Rec vs Team 06 (Gym B)
+SUMMARY:Rec vs Team 06 – Blue (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04. Shirts: us Green\, Team 06 not known yet.
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04. Shirts: us Green\, Team 06 Blue.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20261219T153000Z@calendar-feeds
@@ -39,25 +39,25 @@ DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 0
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270109T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20270109T153000Z
 DTEND:20270109T163000Z
-SUMMARY:Rec vs Hurley 05 (Gym A)
+SUMMARY:Rec vs Hurley 05 – Purple (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04. Shirts: us Green\, Hurley 05 not known yet.
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04. Shirts: us Green\, Hurley 05 Purple.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270116T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20270116T153000Z
 DTEND:20270116T163000Z
-SUMMARY:Rec @ Stansfield 03 (Gym B)
+SUMMARY:Rec @ Stansfield 03 – Black (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03. Shirts: us Green\, Stansfield 03 not known yet.
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03. Shirts: us Green\, Stansfield 03 Black.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270123T153000Z@calendar-feeds
@@ -72,14 +72,14 @@ DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League lis
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270130T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20270130T153000Z
 DTEND:20270130T163000Z
-SUMMARY:Rec vs Team 06 (Gym B)
+SUMMARY:Rec vs Team 06 – Blue (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04. Shirts: us Green\, Team 06 not known yet.
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszczak 04. Shirts: us Green\, Team 06 Blue.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270206T153000Z@calendar-feeds
@@ -94,25 +94,25 @@ DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 0
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270213T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20270213T153000Z
 DTEND:20270213T163000Z
-SUMMARY:Rec vs Hurley 05 (Gym A)
+SUMMARY:Rec vs Hurley 05 – Purple (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04. Shirts: us Green\, Hurley 05 not known yet.
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Hurley 05 @ Maszczak 04. Shirts: us Green\, Hurley 05 Purple.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270220T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T172120Z
+LAST-MODIFIED:20261219T172120Z
+SEQUENCE:3
 DTSTART:20270220T153000Z
 DTEND:20270220T163000Z
-SUMMARY:Rec @ Stansfield 03 (Gym B)
+SUMMARY:Rec @ Stansfield 03 – Black (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03. Shirts: us Green\, Stansfield 03 not known yet.
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfield 03. Shirts: us Green\, Stansfield 03 Black.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270227T153000Z@calendar-feeds
