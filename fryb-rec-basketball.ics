@@ -6,14 +6,14 @@ X-WR-CALNAME:Rec Basketball
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20261205T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T171920Z
+LAST-MODIFIED:20261219T171920Z
+SEQUENCE:3
 DTSTART:20261205T153000Z
 DTEND:20261205T163000Z
-SUMMARY:Rec @ Helfrich 01 (Gym B)
+SUMMARY:Rec @ Helfrich 01 – Red (Gym B)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Helfrich 01. Shirts: us Green\, Helfrich 01 not known yet.
+DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Helfrich 01. Shirts: us Green\, Helfrich 01 Red.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20261212T153000Z@calendar-feeds
@@ -61,14 +61,14 @@ DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfi
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270123T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T171920Z
+LAST-MODIFIED:20261219T171920Z
+SEQUENCE:3
 DTSTART:20270123T153000Z
 DTEND:20270123T163000Z
-SUMMARY:Rec vs Helfrich 01 (Gym C)
+SUMMARY:Rec vs Helfrich 01 – Red (Gym C)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Helfrich 01 @ Maszczak 04. Shirts: us Green\, Helfrich 01 not known yet.
+DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Helfrich 01 @ Maszczak 04. Shirts: us Green\, Helfrich 01 Red.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270130T153000Z@calendar-feeds
@@ -116,13 +116,13 @@ DESCRIPTION:JP Case Middle School > Gym B. League listing: Maszczak 04 @ Stansfi
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270227T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T171920Z
+LAST-MODIFIED:20261219T171920Z
+SEQUENCE:3
 DTSTART:20270227T153000Z
 DTEND:20270227T163000Z
-SUMMARY:Rec @ Helfrich 01 (Gym C)
+SUMMARY:Rec @ Helfrich 01 – Red (Gym C)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Maszczak 04 @ Helfrich 01. Shirts: us Green\, Helfrich 01 not known yet.
+DESCRIPTION:JP Case Middle School > Gym C (closest to rear entrance). League listing: Maszczak 04 @ Helfrich 01. Shirts: us Green\, Helfrich 01 Red.
 END:VEVENT
 END:VCALENDAR
