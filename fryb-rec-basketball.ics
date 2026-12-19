@@ -28,14 +28,14 @@ DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszcz
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20261219T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T154401Z
+LAST-MODIFIED:20261219T154401Z
+SEQUENCE:3
 DTSTART:20261219T153000Z
 DTEND:20261219T163000Z
-SUMMARY:Rec @ Henry 02 (Gym A)
+SUMMARY:Rec @ Henry 02 – Orange (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02. Shirts: us Green\, Henry 02 not known yet.
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02. Shirts: us Green\, Henry 02 Orange.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270109T153000Z@calendar-feeds
@@ -83,14 +83,14 @@ DESCRIPTION:JP Case Middle School > Gym B. League listing: Team Name 06 @ Maszcz
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270206T153000Z@calendar-feeds
-DTSTAMP:20261219T152842Z
-LAST-MODIFIED:20261219T152842Z
-SEQUENCE:2
+DTSTAMP:20261219T154401Z
+LAST-MODIFIED:20261219T154401Z
+SEQUENCE:3
 DTSTART:20270206T153000Z
 DTEND:20270206T163000Z
-SUMMARY:Rec @ Henry 02 (Gym A)
+SUMMARY:Rec @ Henry 02 – Orange (Gym A)
 LOCATION:JP Case Middle School\, 301 Case Blvd\, Flemington\, NJ 08822
-DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02. Shirts: us Green\, Henry 02 not known yet.
+DESCRIPTION:JP Case Middle School > Gym A. League listing: Maszczak 04 @ Henry 02. Shirts: us Green\, Henry 02 Orange.
 END:VEVENT
 BEGIN:VEVENT
 UID:fryb-rec-basketball-20270213T153000Z@calendar-feeds
